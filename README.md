@@ -30,6 +30,8 @@
 
 <a href="https://ora.ai/scan/watchfor.io"><img src="https://ora.ai/api/badge/watchfor.io" alt="ora agent-readiness score" height="76" /></a> <a href="https://is-agentic.com/scan/watchfor.io"><img src="https://watchfor.io/api/badge/is-agentic" alt="is-agentic agent readiness score" height="76" /></a> <a href="https://webmcp.ora.ai/watchfor.io"><img src="https://watchfor.io/api/badge/webmcp" alt="WebMCP audit score" height="76" /></a>
 
+Monitors, alert rules, incidents, status pages, maintenance windows, reports and more are open to code — the same permissions and data as the dashboard, down to the root cause, mute state and next check. A few settings are still [dashboard-only](https://watchfor.io/docs/api#dashboard-only).
+
 - 🔌 **REST API** — [watchfor.io/api/v1](https://watchfor.io/docs/api) · [OpenAPI 3.1](https://watchfor.io/openapi.json) (90 operations) · every monitor reports its latest result in its own terms — days until a domain or certificate expires (with registrar and registry status), blacklist listings, SPF / DMARC / DKIM, Core Web Vitals, the failing Playwright step — and incidents carry post-mortems you can read and write; `has_notification_route` tells you whether a monitor's incident would reach anyone
 - 🤖 **MCP server** (64 tools) — `https://watchfor.io/api/mcp`
 - 📚 **Docs MCP server** (no auth) — `https://watchfor.io/api/docs-mcp`
@@ -41,7 +43,7 @@
 
 ## SDKs & CLI
 
-Official clients for the REST API — so a deploy script, a CI job or your own app can create monitors, read what is down, pull incidents and reports, or pause checks during a release without hand-writing HTTP calls. Zero dependencies, typed, resource for resource with the API, with idempotency keys for safe retries. The npm package also ships a `watchfor` CLI.
+Official clients for the REST API — so a deploy script, a CI job or your own app can create monitors, read what is down, pull incidents and reports, or pause checks during a release without hand-writing HTTP calls. Zero dependencies, typed, resource for resource with the API, with idempotency keys for safe retries. Each package ships a `watchfor` CLI.
 
 | Language | Install | Version |
 | --- | --- | --- |
@@ -59,7 +61,7 @@ const firing = await wf.incidents.list({ status: "firing" });
 
 ```bash
 export WATCHFOR_API_KEY=wf_live_...
-npx watchfor summary
+npx watchfor summary                 # or: watchfor summary (pip / gem)
 npx watchfor incidents --status firing
 npx watchfor report --period 30d
 ```

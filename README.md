@@ -36,6 +36,7 @@ Monitors, alert rules, incidents, status pages, maintenance windows, reports and
 - 🤖 **MCP server** (64 tools) — `https://watchfor.io/api/mcp`
 - 📚 **Docs MCP server** (no auth) — `https://watchfor.io/api/docs-mcp`
 - 🤝 **A2A agent** (19 skills) — `https://watchfor.io/api/a2a`
+- 🧩 **Plugin for Claude Code, Cursor and Codex** — eleven agent skills plus the MCP server, OAuth sign-in · Claude Code: `/plugin marketplace add watchfor-io/agent-toolkit` then `/plugin install watchfor@watchfor` · [install steps](https://github.com/watchfor-io/agent-toolkit#install)
 - 🧪 **No-auth sandbox** — `https://watchfor.io/api/v1/sandbox`
 - 🩺 **Live diagnostics** (27 on-demand checks) — `https://watchfor.io/api/v1/diagnostics` · DNS, propagation, DNS health, TLS grade, mail server grade, PHP version, software exposure, game server status, HTTP headers, CDN, ping, traceroute, ports, e-mail policy and more, run from the probe fleet; graded checks return the same A+ to F grade as the dashboard, with what capped it and the fix. A model can reason about a site; it has no machine in 20 locations.
 - 📈 **Prometheus metrics** (Pro plan and above) — `https://watchfor.io/api/v1/metrics` · status, incident-based uptime, response times, SSL and domain expiry, heartbeats and hosts for your own Prometheus, with a [Grafana dashboard](https://watchfor.io/docs/api/prometheus#grafana-dashboard)
@@ -92,6 +93,6 @@ Also: [Ping](https://watchfor.io/ping-test) · [Traceroute](https://watchfor.io/
 
 - **[`agent`](https://github.com/watchfor-io/agent)** — watchfor-agent, the Linux host agent [![release](https://img.shields.io/github/v/release/watchfor-io/agent?display_name=tag)](https://github.com/watchfor-io/agent/releases/latest) [![license](https://img.shields.io/github/license/watchfor-io/agent?cacheSeconds=86400)](https://github.com/watchfor-io/agent/blob/main/LICENSE) — one static Go binary (amd64, arm64), a one-line install, outbound HTTPS only, nothing executed from configuration, signed and reproducible releases, opt-in auto-update · [about the agent](https://watchfor.io/agent)
 - **[`prometheus-exporter`](https://github.com/watchfor-io/prometheus-exporter)** — polls the metrics endpoint for one or more organizations and serves it on `/metrics`: one target for several organizations, keys kept in a Kubernetes Secret, its own health metrics · Go, distroless image
-- **[`agent-toolkit`](https://github.com/watchfor-io/agent-toolkit)** — AGENTS.md, agent skills, plugin manifest and MCP config
+- **[`agent-toolkit`](https://github.com/watchfor-io/agent-toolkit)** — the WatchFor plugin for Claude Code, Cursor and Codex: eleven agent skills, AGENTS.md, plugin manifests and MCP config
 
 Agent quickstart: [watchfor.io/agents.md](https://watchfor.io/agents.md) · Docs: [watchfor.io/docs](https://watchfor.io/docs) · Comparisons: [watchfor.io/comparisons](https://watchfor.io/comparisons) · Engineering blog: [watchfor.io/blog](https://watchfor.io/blog) · Changelog: [watchfor.io/changelog](https://watchfor.io/changelog) · Press kit: [watchfor.io/press](https://watchfor.io/press)

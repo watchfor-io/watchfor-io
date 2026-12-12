@@ -31,6 +31,8 @@
 **Home Assistant can't tell you it's down. WatchFor can.**
 Your home, watched from outside. Free for one Home Assistant. Secure by design: open source, hosted in the EU, and only the sensors you choose ever leave your home.
 
+<a href="https://github.com/watchfor-io/home-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/watchfor-home-assistant-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/watchfor-home-assistant-light.webp" /><img src="assets/watchfor-home-assistant-dark.webp" alt="The WatchFor dashboard inside Home Assistant: status headline, search, KPI tiles for Home Assistant, home health, monitors, servers, incidents and expiring certificates, a Needs attention list with offline devices and a low battery, and Home health watches" width="100%" /></picture></a>
+
 - **Alerts from outside** when Home Assistant, the power or the internet goes down: a heartbeat from your home, judged by WatchFor, so the alert still arrives when the house is dark
 - **Device health that makes sense** — offline Zigbee/Z-Wave/Wi-Fi devices, low batteries, a Zigbee coordinator watch (Zigbee2MQTT or ZHA), backups, pending updates and repairs, and watches on any entity, area or label (*door left open for 10 min*, *freezer above −15 °C*, *automation didn't run by 07:00*)
 - **Two-way** — your WatchFor monitors, incidents and certificates inside Home Assistant as devices and entities, a ready dashboard in the sidebar with smart search, acknowledge from Home Assistant, Assist tools, and blueprints to announce an incident on a speaker or flash the lights

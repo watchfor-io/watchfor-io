@@ -26,6 +26,18 @@
 - **[Reports](https://watchfor.io/reporting)** — weekly/monthly email reports with MTTR/MTBF and trends, the same data over the API; custom periods and per-client (tag) reports on Pro and up
 - **[Data history](https://watchfor.io/docs/organization/data-retention)** — uptime and incident history kept forever on every plan; charts up to 5 years, individual check results 30–180 days, screenshots, traces and Lighthouse reports 7–90 days
 
+## Home Assistant
+
+**Home Assistant can't tell you it's down. WatchFor can.**
+Your home, watched from outside. Free for one Home Assistant. Secure by design: open source, hosted in the EU, and only the sensors you choose ever leave your home.
+
+- **Alerts from outside** when Home Assistant, the power or the internet goes down: a heartbeat from your home, judged by WatchFor, so the alert still arrives when the house is dark
+- **Device health that makes sense** — offline Zigbee/Z-Wave/Wi-Fi devices, low batteries, a Zigbee coordinator watch (Zigbee2MQTT or ZHA), backups, pending updates and repairs, and watches on any entity, area or label (*door left open for 10 min*, *freezer above −15 °C*, *automation didn't run by 07:00*)
+- **Two-way** — your WatchFor monitors, incidents and certificates inside Home Assistant as devices and entities, a ready dashboard in the sidebar with smart search, acknowledge from Home Assistant, Assist tools, and blueprints to announce an incident on a speaker or flash the lights
+- **Install** — Home Assistant › Settings › Marketplace › *Add from link* → `watchfor-io/home-assistant` (or [one click](https://my.home-assistant.io/redirect/marketplace_repository/?owner=watchfor-io&repository=home-assistant&category=integration)), then *Add integration › WatchFor*
+
+[Repository](https://github.com/watchfor-io/home-assistant) · [Latest release](https://github.com/watchfor-io/home-assistant/releases/latest) · [Overview](https://watchfor.io/home-assistant-monitoring) · [What leaves your home](https://github.com/watchfor-io/home-assistant/blob/main/PRIVACY.md)
+
 ## For developers & agents
 
 <a href="https://ora.ai/scan/watchfor.io"><img src="https://ora.ai/api/badge/watchfor.io" alt="ora agent-readiness score" height="76" /></a> <a href="https://is-agentic.com/scan/watchfor.io"><img src="https://watchfor.io/api/badge/is-agentic" alt="is-agentic agent readiness score" height="76" /></a> <a href="https://webmcp.ora.ai/watchfor.io"><img src="https://watchfor.io/api/badge/webmcp" alt="WebMCP audit score" height="76" /></a>
